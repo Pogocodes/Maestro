@@ -1,0 +1,14 @@
+# Maestro — Python dependencies
+# Install with: pip install -r requirements.txt
+#
+# The core orchestration (maestro_core.py) uses only the Python standard library.
+# LLM integration also uses only the standard library (urllib) — no 3rd-party HTTP client needed.
+# Ollama must be installed separately: https://ollama.com
+
+# Optional: structured output helpers (not required for core functionality)
+# python-dotenv>=1.0.0     # for loading .env files automatically
+
+# If you want to use python-dotenv to auto-load .env:
+# pip install python-dotenv
+# Then add to top of main.py / test_ollama.py:
+#   from dotenv import load_dotenv; load_dotenv()
